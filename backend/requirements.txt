@@ -1,0 +1,30 @@
+# =============================================================================
+# Indian Financial Intelligence Platform - Dependencies
+# =============================================================================
+
+# Web Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+
+# Data Validation
+pydantic>=2.5.0
+
+# Stock Data
+yfinance>=0.2.36
+
+# Data Processing
+pandas>=2.1.0
+numpy>=1.26.0
+
+# Claude AI
+anthropic>=0.40.0
+
+# HTTP Client
+httpx>=0.26.0
+
+# Utilities
+python-dotenv>=1.0.0
+
+# Logging
+loguru>=0.7.0
